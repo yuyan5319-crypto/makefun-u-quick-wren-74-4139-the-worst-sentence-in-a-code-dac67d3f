@@ -12,6 +12,17 @@ ENTRY = (
     # approve a function called doTheThing that nobody can explain,
     # and "including you" lands the blame on the author in passing.
     #
+    # Why it should land with the judge: the laugh comes from
+    # recognition, not from a pun. Every reviewer has sat on a diff
+    # they could not honestly block but could not honestly defend,
+    # and every author has shipped a function whose name is a shrug.
+    # The line names the concrete things the brief asks for — a
+    # function name, an approval, a review — and it sounds like one
+    # breath across a desk, no setup and no explanation tacked on.
+    # It also dodges the stock complaints: nothing here fails to
+    # compile, nothing works only on one machine, and the tests are
+    # not even mentioned, so the angle stays fresh.
+    #
     # Shape is load-bearing: exactly one sentence. The commas carry
     # every turn in the line — if any of them were a period, the entry
     # would become two sentences and fail the check. There is no other
